@@ -1,0 +1,25 @@
+{
+  "videos": [
+    {
+      "id": "v01",
+      "title": "Forgotten Dell",
+      "label": "Environment study",
+      "url": "",
+      "thumbnail": "assets/images/artwork-03.svg"
+    },
+    {
+      "id": "v02",
+      "title": "Saber 'Fate'",
+      "label": "Character process",
+      "url": "",
+      "thumbnail": "assets/images/artwork-02.svg"
+    },
+    {
+      "id": "v03",
+      "title": "Tainted Love",
+      "label": "Illustration process",
+      "url": "",
+      "thumbnail": "assets/images/artwork-05.svg"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "services": [
+    {
+      "id": "c01",
+      "name": "Head-Shot",
+      "price": "$\u2014",
+      "description": "Portrait illustration focused on expression, likeness and personality.",
+      "status": "Open"
+    },
+    {
+      "id": "c02",
+      "name": "Half-Body",
+      "price": "$\u2014",
+      "description": "Character illustration from the waist up, with expressive posing.",
+      "status": "Open"
+    },
+    {
+      "id": "c03",
+      "name": "Full-Body",
+      "price": "$\u2014",
+      "description": "A complete character illustration with outfit and silhouette details.",
+      "status": "Open"
+    },
+    {
+      "id": "c04",
+      "name": "Concept",
+      "price": "$\u2014",
+      "description": "Custom concept exploration for characters, props or environments.",
+      "status": "Ask"
+    }
+  ]
+}

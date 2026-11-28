@@ -1,0 +1,15 @@
+:root {
+    --bg: #100D1A;
+    --surface: #1B1628;
+    --surface-2: #241C35;
+    --purple: #8B5CF6;
+    --red: #F05268;
+    --blue: #4D8DFF;
+    --text: #F2EDF7;
+    --muted: #AAA1B5;
+    --line: rgba(242, 237, 247, .14);
+    --font-body: Georgia, 'Times New Roman', serif;
+    --font-display: 'Art Nuvo UltraRough', Georgia, serif;
+    --max: 1240px;
+    --ease: cubic-bezier(.2, .75, .25, 1)
+}

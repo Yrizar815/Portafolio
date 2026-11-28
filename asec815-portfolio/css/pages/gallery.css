@@ -1,0 +1,27 @@
+.gallery-intro {
+    padding: 72px 0 30px
+}
+
+.filters {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 25px 0 34px
+}
+
+.filter-btn {
+    border: 1px solid var(--line);
+    background: transparent;
+    color: var(--muted);
+    padding: 9px 16px;
+    cursor: pointer;
+    font: inherit;
+    font-size: .8rem
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    border-color: var(--purple);
+    color: var(--text);
+    background: rgba(139, 92, 246, .12)
+}

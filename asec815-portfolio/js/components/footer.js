@@ -1,0 +1,1 @@
+export function renderFooter() { const el = document.querySelector("[data-footer]"); if (el) el.innerHTML = `<div class="container footer-inner"><span>© ${new Date().getFullYear()} ASEC 815 · Digital Artist</span><span>Designed as a space for visual stories.</span></div>`; }

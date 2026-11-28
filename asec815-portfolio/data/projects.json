@@ -1,0 +1,64 @@
+{
+  "projects": [
+    {
+      "id": "p01",
+      "title": "The Hollow Garden",
+      "category": "Personal",
+      "type": "Environment Concept",
+      "year": "2026",
+      "description": "An atmospheric environment study exploring an overgrown sanctuary and forgotten architecture.",
+      "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/sign/Imagenes/descarga.jfif?token=eyJraWQiOiIzMWM0M2E0Ny1mY2U5LTQ4YjQtYjRiNi1mZDQ4NTk0MmUzMTciLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJJbWFnZW5lcy9kZXNjYXJnYS5qZmlmIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NTgyMTY2NSwiZXhwIjoxNzk2NDI2NDY1fQ.3vlEZwfKyAjGseCe1Zu6ktNyKhF-E9jI9IU8kgEsgCPm-C7DJmQVbw2IX1O_tab647XSJf7y9AJ5oTOAhh6m_Q",
+      "featured": true
+    },
+    {
+      "id": "p02",
+      "title": "Ashen Wanderer",
+      "category": "Personal",
+      "type": "Character Design",
+      "year": "2026",
+      "description": "Character exploration focused on silhouette, material language and visual storytelling.",
+      "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/sign/Imagenes/Regresa%20conmigo%20-%20XianCheng.jfif?token=eyJraWQiOiIzMWM0M2E0Ny1mY2U5LTQ4YjQtYjRiNi1mZDQ4NTk0MmUzMTciLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJJbWFnZW5lcy9SZWdyZXNhIGNvbm1pZ28gLSBYaWFuQ2hlbmcuamZpZiIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3OTU4MjE5NDEsImV4cCI6MTc5NjQyNjc0MX0.wT3u9ESZzjVIiNDK6Uu_AZYUceJE4aBqvAMvaScmxHhXmVNhUuDZtYFjGaTp1zH0sbsXSAAhvIvH3t-OrPHOHA",
+      "featured": true
+    },
+    {
+      "id": "p03",
+      "title": "Echoes of Blue",
+      "category": "School",
+      "type": "Illustration",
+      "year": "2025",
+      "description": "A color and lighting study built around a quiet, cinematic moment.",
+      "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/sign/Imagenes/Vietnam.jfif?token=eyJraWQiOiIzMWM0M2E0Ny1mY2U5LTQ4YjQtYjRiNi1mZDQ4NTk0MmUzMTciLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJJbWFnZW5lcy9WaWV0bmFtLmpmaWYiLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzk1ODIxOTYxLCJleHAiOjE3OTY0MjY3NjF9.QOOCzaDyCA5r95Z3ZkkEgsZBvEBhs8zTYAGb5Sq8IcsfYDuMAn27r-XgwXXy7P2v_-8G2os25vgctz2M-AtVEQ",
+      "featured": false
+    },
+    {
+      "id": "p04",
+      "title": "Crimson Relic",
+      "category": "Various",
+      "type": "Prop Design",
+      "year": "2025",
+      "description": "A collection of visual experiments for a mysterious ancient artifact.",
+      "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/sign/Imagenes/Vietnam.jfif?token=eyJraWQiOiIzMWM0M2E0Ny1mY2U5LTQ4YjQtYjRiNi1mZDQ4NTk0MmUzMTciLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJJbWFnZW5lcy9WaWV0bmFtLmpmaWYiLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzk1ODIyMDMwLCJleHAiOjE3OTY0MjY4MzB9.h9INVhngtdyp5xXFPxb5m9pjDAg2JjH35emOyR_X3X2YP4SZm1Ukw5T_oJcbUAWfRNDwRBrsYxzHIGTTQsKCuw",
+      "featured": false
+    },
+    {
+      "id": "p05",
+      "title": "Mothkeeper",
+      "category": "School",
+      "type": "Character Design",
+      "year": "2025",
+      "description": "A character concept exploring shape language and narrative accessories.",
+      "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/sign/Imagenes/narusasu%20x%20hello%20kitty.jfif?token=eyJraWQiOiIzMWM0M2E0Ny1mY2U5LTQ4YjQtYjRiNi1mZDQ4NTk0MmUzMTciLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJJbWFnZW5lcy9uYXJ1c2FzdSB4IGhlbGxvIGtpdHR5LmpmaWYiLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzk1ODIyNDM1LCJleHAiOjE3OTY0MjcyMzV9.hnFPqE7swka1gmiRsZky02DHEwQ9zvq2Xl1e7QhxuPm9X6rgfGZvI6Fjxk4EVPjVhQEDbLqaC9Jzj-HPL0EH6Q",
+      "featured": true
+    },
+    {
+      "id": "p06",
+      "title": "Last Light Station",
+      "category": "Various",
+      "type": "Environment Concept",
+      "year": "2024",
+      "description": "An environment composition balancing warm light and cool atmospheric shadows.",
+      "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/sign/Imagenes/descarga%20(2).jfif?token=eyJraWQiOiIzMWM0M2E0Ny1mY2U5LTQ4YjQtYjRiNi1mZDQ4NTk0MmUzMTciLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJJbWFnZW5lcy9kZXNjYXJnYSAoMikuamZpZiIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3OTU4MjI0ODMsImV4cCI6MTc5NjQyNzI4M30._s-2ix9g3X_ogE29pkH00KMRseSK9QOSMuBf7kAdywLXF91NflzXt0k1OwrVXeSdvDS9l9PJt9hgD9oJMVvwWw",
+      "featured": false
+    }
+  ]
+}
