@@ -1,25 +1,24 @@
 {
   "videos": [
     {
-      "id": "v01",
-      "title": "Forgotten Dell",
-      "label": "Environment study",
+      "title": "After The Rain — Speedpaint",
+      "label": "Real-time: 4h 30m • Procreate",
       "url": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/Speedpaint.mp4",
-      "thumbnail": "assets/images/artwork-03.svg"
+      "thumbnail": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/Speedpaint.mp4"
     },
+
     {
-      "id": "v02",
-      "title": "Saber 'Fate'",
-      "label": "Character process",
-      "url": "",
-      "thumbnail": "assets/images/artwork-02.svg"
+      "title": "White Moka — Speedpaint",
+      "label": "Real-time: 4h 30m • Procreate",
+      "url": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/Speedpaint%20(Paint%20Tool%20SAI)%20commission.mp4",
+      "thumbnail": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/Speedpaint%20(Paint%20Tool%20SAI)%20commission.mp4"
     },
+
     {
-      "id": "v03",
-      "title": "Tainted Love",
-      "label": "Illustration process",
-      "url": "",
-      "thumbnail": "assets/images/artwork-05.svg"
+      "title": "Miku — Speedpaint",
+      "label": "Real-time: 4h 30m • Procreate",
+      "url": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/Hatsune%20Miku(speedpaint).mp4",
+      "thumbnail": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/Hatsune%20Miku(speedpaint).mp4"
     }
   ]
 }

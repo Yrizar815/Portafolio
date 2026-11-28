@@ -1,12 +1,12 @@
 .commission-header {
     text-align: center;
-    padding: 80px 0 42px
+    padding: 80px 0 42px;
 }
 
 .commission-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 16px
+    gap: 16px;
 }
 
 .commission-card {
@@ -15,54 +15,154 @@
     padding: 20px 18px;
     display: flex;
     flex-direction: column;
-    min-height: 310px
+    min-height: 310px;
 }
 
 .commission-card .service-art {
-    aspect-ratio: 1.35;
-    background: linear-gradient(135deg, rgba(139, 92, 246, .25), rgba(77, 141, 255, .12)), var(--surface-2);
-    display: grid;
-    place-items: center;
+    position: relative;
+    width: 100%;
+    height: 180px;
+    background: var(--surface-2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
     margin-bottom: 18px;
-    overflow: hidden
+    overflow: hidden;
+}
+
+.commission-card .service-art img {
+    position: absolute;
+    inset: 0;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    display: block;
 }
 
 .service-art span {
     font-family: var(--font-display);
     font-size: 3rem;
-    color: rgba(242, 237, 247, .75)
+    color: rgba(242, 237, 247, .75);
 }
 
 .commission-card h3 {
     font-size: 1.35rem;
-    margin: 0
+    margin: 0;
 }
 
 .commission-card .price {
     font-size: 1.2rem;
     color: var(--red);
-    margin: 5px 0
+    margin: 5px 0;
 }
 
 .commission-card p {
     font-size: .82rem;
-    flex: 1
+    flex: 1;
 }
 
 .commission-card .button {
     width: 100%;
     font-size: .68rem;
-    padding: 10px 8px
+    padding: 10px 8px;
+    cursor: pointer;
 }
 
 @media(max-width:900px) {
     .commission-grid {
-        grid-template-columns: repeat(2, 1fr)
+        grid-template-columns: repeat(2, 1fr);
     }
 }
 
 @media(max-width:560px) {
     .commission-grid {
-        grid-template-columns: 1fr
+        grid-template-columns: 1fr;
     }
+}
+
+/* Modal y Formulario de Comisión */
+.commission-modal {
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: inherit;
+    padding: 0;
+    max-width: 500px;
+    width: calc(100% - 2rem);
+    margin: auto;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.7);
+}
+
+.commission-modal::backdrop {
+    background: rgba(8, 6, 15, 0.82);
+    backdrop-filter: blur(5px);
+}
+
+.commission-modal-box {
+    position: relative;
+    padding: 28px 24px;
+}
+
+.commission-modal-box h2 {
+    margin: 4px 0 18px;
+    font-size: 1.6rem;
+}
+
+.commission-modal-close {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    width: 34px;
+    height: 34px;
+    border: 1px solid var(--line);
+    background: var(--surface-2);
+    color: inherit;
+    font-size: 1.35rem;
+    line-height: 1;
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+}
+
+.commission-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.commission-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: .8rem;
+}
+
+.commission-form input,
+.commission-form select,
+.commission-form textarea {
+    width: 100%;
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    color: inherit;
+    font: inherit;
+    font-size: .88rem;
+    padding: 10px 12px;
+}
+
+.commission-form input:focus,
+.commission-form select:focus,
+.commission-form textarea:focus {
+    outline: none;
+    border-color: var(--red);
+}
+
+.commission-form .button {
+    width: 100%;
+    margin-top: 4px;
+    cursor: pointer;
+}
+
+.form-feedback {
+    font-size: .8rem;
+    color: var(--red);
+    min-height: 1.1em;
 }

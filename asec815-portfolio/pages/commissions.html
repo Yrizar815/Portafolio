@@ -1,65 +1,94 @@
 <!doctype html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#100D1A"><meta name="description" content="ASEC 815 — Digital artist portfolio.">
-<title>Commissions | ASEC 815</title>
-<link rel="stylesheet" href="../css/global/variables.css">
-
-<link rel="stylesheet" href="../css/global/reset.css">
-
-<link rel="stylesheet" href="../css/global/typography.css">
-
-<link rel="stylesheet" href="../css/global/animations.css">
-
-<link rel="stylesheet" href="../css/components/layout.css">
-
-<link rel="stylesheet" href="../css/components/cards.css">
-
-<link rel="stylesheet" href="../css/pages/commissions.css">
-
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#100D1A">
+    <meta name="description" content="ASEC 815 — Digital artist portfolio.">
+    <title>Commissions | ASEC 815</title>
+    <link rel="stylesheet" href="../css/global/variables.css">
+    <link rel="stylesheet" href="../css/global/reset.css">
+    <link rel="stylesheet" href="../css/global/typography.css">
+    <link rel="stylesheet" href="../css/global/animations.css">
+    <link rel="stylesheet" href="../css/components/layout.css">
+    <link rel="stylesheet" href="../css/components/cards.css">
+    <link rel="stylesheet" href="../css/pages/commissions.css">
 </head>
 
 <body>
-    
     <div class="site-shell">
+        <header class="site-header">
+            <div class="container nav-wrap">
+                <a class="brand" data-brand href="../index.html">ASEC 815</a>
+                <button class="menu-toggle" data-menu-toggle aria-expanded="false"
+                    aria-label="Toggle navigation">MENU</button>
+                <nav class="nav-links" data-nav aria-label="Main navigation">
+                    <a href="../index.html">Home</a>
+                    <a href="../pages/gallery.html">Gallery</a>
+                    <a href="../pages/speedpaints.html">Speedpaints</a>
+                    <a href="../pages/commissions.html">Commissions</a>
+                    <a href="../pages/biography.html">Biography</a>
+                </nav>
+            </div>
+        </header>
+        <main class="site-main">
+            <section class="container commission-header">
+                <p class="eyebrow">Let's create something</p>
+                <h1>Commissions</h1>
+                <p>Choose a starting point for your next character or concept.</p>
+            </section>
+            <section class="container">
+                <div class="commission-grid" data-commission-grid></div>
+                
+            </section>
+        </main>
+        <footer class="site-footer" data-footer></footer>
+    </div>
 
-<header class="site-header">
-    
-    <div class="container nav-wrap">
-    
-    <a class="brand" data-brand href="../index.html">
-        ASEC 815
-    </a>
-    
-    <button class="menu-toggle" data-menu-toggle aria-expanded="false" aria-label="Toggle navigation">
-        MENU
-    </button>
-    
-    <nav class="nav-links" data-nav aria-label="Main navigation">
-        <a href="../index.html">
-            Home
-        </a>
+    <!-- Modal de solicitud de comisión -->
+    <dialog class="commission-modal" data-commission-modal>
+        <div class="commission-modal-box">
+            <button class="commission-modal-close" type="button" data-modal-close
+                aria-label="Close form">&times;</button>
+            <p class="eyebrow">Commission Inquiry</p>
+            <h2>Request a Commission</h2>
 
-<a href="../pages/gallery.html">
-    Gallery
-</a>
+            <form class="commission-form" data-commission-form>
+                <label>
+                    <span>Commission Type</span>
+                    <select name="commissionType" data-commission-select required></select>
+                </label>
 
-<a href="../pages/speedpaints.html">
-    Speedpaints
-</a>
+                <label>
+                    <span>Your Name</span>
+                    <input type="text" name="clientName" placeholder="e.g. Alex Rivera" required>
+                </label>
 
-<a href="../pages/commissions.html">
-    Commissions
-</a>
+                <label>
+                    <span>Email Address</span>
+                    <input type="email" name="clientEmail" placeholder="you@example.com" required>
+                </label>
 
-<a href="../pages/biography.html">
-    Biography
-</a>
+                <label>
+                    <span>Reference Link (Optional)</span>
+                    <input type="url" name="referenceUrl" placeholder="https://drive.google.com/... or Pinterest/Imgur">
+                </label>
 
-</nav>
-</div>
-</header>
-<main class="site-main">
-<section class="container commission-header"><p class="eyebrow">Let's create something</p><h1>Commissions</h1><p>Choose a starting point for your next character or concept.</p></section><section class="container"><div class="commission-grid" data-commission-grid></div><p style="text-align:center;margin-top:28px">Prices are temporary placeholders and can be edited in <code>data/commissions.json</code>.</p></section>
-</main><footer class="site-footer" data-footer></footer></div><script type="module" src="../js/pages/commissions.js"></script></body></html>
+                <label>
+                    <span>Project Details &amp; Ideas</span>
+                    <textarea name="details" rows="4" placeholder="Describe your character, pose, mood, or deadline..."
+                        required></textarea>
+                </label>
+
+                <div class="form-feedback" data-form-feedback role="status" aria-live="polite"></div>
+
+                <button class="button" type="submit">Send Request</button>
+            </form>
+        </div>
+    </dialog>
+
+    <script type="module" src="../js/pages/commissions.js"></script>
+</body>
+
+</html>

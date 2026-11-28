@@ -1,32 +1,36 @@
 {
-  "services": [
+  "commissions": [
     {
-      "id": "c01",
-      "name": "Head-Shot",
-      "price": "$\u2014",
-      "description": "Portrait illustration focused on expression, likeness and personality.",
-      "status": "Open"
+      "title": "Portrait / Bust",
+      "price": "$45 USD",
+      "description": "High-detail character portrait from the shoulders up with custom lighting.",
+      "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/P1-1.png",
+      "orderUrl": "mailto:asec815@example.com?subject=Commission:%20Portrait",
+      "buttonLabel": "Request"
     },
     {
-      "id": "c02",
-      "name": "Half-Body",
-      "price": "$\u2014",
-      "description": "Character illustration from the waist up, with expressive posing.",
-      "status": "Open"
+      "title": "Half-Body",
+      "price": "$75 USD",
+      "description": "Expressive pose and costume details up to the waist with atmospheric background.",
+      "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/NE.png",
+      "orderUrl": "mailto:asec815@example.com?subject=Commission:%20Half-Body",
+      "buttonLabel": "Request"
     },
     {
-      "id": "c03",
-      "name": "Full-Body",
-      "price": "$\u2014",
-      "description": "A complete character illustration with outfit and silhouette details.",
-      "status": "Open"
+      "title": "Full Character",
+      "price": "$110 USD",
+      "description": "Complete character design or full-body illustration with silhouette and prop focus.",
+      "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/Triton.png",
+      "orderUrl": "mailto:asec815@example.com?subject=Commission:%20Full%20Character",
+      "buttonLabel": "Request"
     },
     {
-      "id": "c04",
-      "name": "Concept",
-      "price": "$\u2014",
-      "description": "Custom concept exploration for characters, props or environments.",
-      "status": "Ask"
+      "title": "Full Scene",
+      "price": "$150 USD",
+      "description": "Full illustration integrating character and detailed environment storytelling.",
+      "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/descarga%20(1).jfif",
+      "orderUrl": "mailto:asec815@example.com?subject=Commission:%20Full%20Scene",
+      "buttonLabel": "Request"
     }
   ]
 }

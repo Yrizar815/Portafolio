@@ -10,3 +10,12 @@
     background: rgba(27, 22, 40, .5);
     box-shadow: 0 20px 80px rgba(0, 0, 0, .18)
 }
+
+.video-card video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+  background: #000;
+}

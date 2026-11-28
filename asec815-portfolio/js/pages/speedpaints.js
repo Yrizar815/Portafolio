@@ -15,7 +15,6 @@ function renderVideoMedia(video) {
   const url = video.url || "";
   const poster = video.thumbnail ? `poster="${escapeHTML(resolveAsset(video.thumbnail))}"` : "";
 
-  // Detecta si es un archivo de video directo (.mp4, .webm, .ogg)
   if (/\.(mp4|webm|ogg)(\?.*)?$/i.test(url)) {
     return `
       <video controls preload="metadata" playsinline ${poster}>
@@ -25,7 +24,6 @@ function renderVideoMedia(video) {
     `;
   }
 
-  // Respaldo por si algún video es un enlace externo (ej. YouTube) o placeholder
   return `
     <a href="${escapeHTML(url || "#")}" ${url ? 'target="_blank" rel="noopener"' : 'aria-label="Video placeholder"'}>
       <img src="${escapeHTML(resolveAsset(video.thumbnail))}" alt="${escapeHTML(video.title ?? "")}" loading="lazy">
