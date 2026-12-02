@@ -1,15 +1,16 @@
 import "../app.js";
 import { api } from "../services/api.js";
+import { submitCommissionForm } from "../services/web3formsService.js";
 import { qs, escapeHTML } from "../utils/dom.js";
 
 const ROOT_URL = new URL("../../", import.meta.url);
-const ARTIST_EMAIL = "asec815.art@gmail.com"; // Cambia esto por tu correo real
 
 const target = qs("[data-commission-grid]");
 const modal = qs("[data-commission-modal]");
 const form = qs("[data-commission-form]");
 const select = qs("[data-commission-select]");
 const feedback = qs("[data-form-feedback]");
+const submitBtn = qs("[data-submit-btn]");
 
 function resolveImage(src) {
     if (!src) return "";
@@ -55,7 +56,7 @@ if (target) {
             })
             .join("");
 
-        // 2. Poblar el <select> del formulario con las mismas opciones
+        // 2. Poblar el <select> del formulario
         if (select) {
             select.innerHTML = items
                 .map((item) => {
@@ -72,7 +73,7 @@ if (target) {
 
             if (select) select.value = btn.dataset.commissionValue;
             if (feedback) feedback.textContent = "";
-            modal.showModal();
+            modal.show();
         });
 
         // 4. Cerrar modal (botón X o clic fuera)
@@ -83,32 +84,50 @@ if (target) {
             });
         }
 
-        // 5. Manejar envío del formulario
+        document.addEventListener("keydown", (e) => {
+            if (e.key === "Escape" && modal.open) modal.close();
+        });
+
+        // 5. Envío mediante Web3Forms
         if (form) {
-            form.addEventListener("submit", (e) => {
+            form.addEventListener("submit", async (e) => {
                 e.preventDefault();
-                const formData = new FormData(form);
-                const type = formData.get("commissionType");
-                const name = formData.get("clientName");
-                const email = formData.get("clientEmail");
-                const reference = formData.get("referenceUrl") || "None provided";
-                const details = formData.get("details");
 
-                const subject = encodeURIComponent(`Commission Request: ${type} — ${name}`);
-                const body = encodeURIComponent(
-                    `Name: ${name}\nEmail: ${email}\nCommission Type: ${type}\nReference: ${reference}\n\nDetails:\n${details}`
-                );
-
+                if (submitBtn) {
+                    submitBtn.disabled = true;
+                    submitBtn.textContent = "Sending...";
+                }
                 if (feedback) {
-                    feedback.textContent = "Opening your email client with your request details...";
+                    feedback.dataset.state = "pending";
+                    feedback.textContent = "Sending your request...";
                 }
 
-                window.location.href = `mailto:${ARTIST_EMAIL}?subject=${subject}&body=${body}`;
+                try {
+                    await submitCommissionForm(form);
 
-                setTimeout(() => {
+                    if (feedback) {
+                        feedback.dataset.state = "success";
+                        feedback.textContent = "Request sent! I will get back to you soon.";
+                    }
+
                     form.reset();
-                    modal?.close();
-                }, 1200);
+                    if (window.hcaptcha) window.hcaptcha.reset();
+
+                    setTimeout(() => {
+                        modal?.close();
+                        if (feedback) feedback.textContent = "";
+                    }, 1800);
+                } catch (error) {
+                    if (feedback) {
+                        feedback.dataset.state = "error";
+                        feedback.textContent = error.message;
+                    }
+                } finally {
+                    if (submitBtn) {
+                        submitBtn.disabled = false;
+                        submitBtn.textContent = "Send Request";
+                    }
+                }
             });
         }
     } catch (error) {

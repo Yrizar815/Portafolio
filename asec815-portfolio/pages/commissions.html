@@ -40,7 +40,6 @@
             </section>
             <section class="container">
                 <div class="commission-grid" data-commission-grid></div>
-                
             </section>
         </main>
         <footer class="site-footer" data-footer></footer>
@@ -55,6 +54,10 @@
             <h2>Request a Commission</h2>
 
             <form class="commission-form" data-commission-form>
+                <!-- Seguridad Honeypot gratuita de Web3Forms (invisible para humanos) -->
+                <input type="checkbox" name="botcheck" class="hidden" style="display: none;" tabindex="-1"
+                    autocomplete="off">
+
                 <label>
                     <span>Commission Type</span>
                     <select name="commissionType" data-commission-select required></select>
@@ -81,13 +84,17 @@
                         required></textarea>
                 </label>
 
+                <!-- hCaptcha gratuito gestionado por Web3Forms -->
+                <div class="h-captcha" data-captcha="true" data-theme="dark"></div>
+
                 <div class="form-feedback" data-form-feedback role="status" aria-live="polite"></div>
 
-                <button class="button" type="submit">Send Request</button>
+                <button class="button" type="submit" data-submit-btn>Send Request</button>
             </form>
         </div>
     </dialog>
 
+    <script src="https://web3forms.com/client/script.js" async defer></script>
     <script type="module" src="../js/pages/commissions.js"></script>
 </body>
 
