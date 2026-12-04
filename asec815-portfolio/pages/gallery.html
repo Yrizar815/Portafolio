@@ -1,13 +1,61 @@
 <!doctype html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#100D1A"><meta name="description" content="ASEC 815 — Digital artist portfolio.">
-<title>Gallery | ASEC 815</title>
-<link rel="stylesheet" href="../css/global/variables.css"><link rel="stylesheet" href="../css/global/reset.css"><link rel="stylesheet" href="../css/global/typography.css"><link rel="stylesheet" href="../css/global/animations.css"><link rel="stylesheet" href="../css/components/layout.css"><link rel="stylesheet" href="../css/components/cards.css"><link rel="stylesheet" href="../css/pages/gallery.css">
-</head><body><div class="site-shell">
-<header class="site-header"><div class="container nav-wrap"><a class="brand" data-brand href="../index.html">ASEC 815</a><button class="menu-toggle" data-menu-toggle aria-expanded="false" aria-label="Toggle navigation">MENU</button><nav class="nav-links" data-nav aria-label="Main navigation">
-<a href="../index.html">Home</a><a href="../pages/gallery.html">Gallery</a><a href="../pages/speedpaints.html">Speedpaints</a><a href="../pages/commissions.html">Commissions</a><a href="../pages/biography.html">Biography</a>
-</nav></div></header><main class="site-main">
-<section class="container gallery-intro"><p class="eyebrow">A collection of visual explorations</p><h1>Gallery</h1><p>Illustration, process, covers and character design.</p><div class="filters"><button class="filter-btn active" data-filter="All">All works</button><button class="filter-btn" data-filter="Personal">Personal</button><button class="filter-btn" data-filter="School">School</button><button class="filter-btn" data-filter="Various">Various</button></div></section><section class="container"><div class="project-grid" data-project-grid></div></section>
-</main><footer class="site-footer" data-footer></footer></div><script type="module" src="../js/pages/gallery.js"></script></body></html>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#100D1A">
+    <meta name="description" content="ASEC 815 — Digital artist portfolio.">
+    <title>Gallery | ASEC 815</title>
+    <link rel="stylesheet" href="../css/global/variables.css">
+    <link rel="stylesheet" href="../css/global/reset.css">
+    <link rel="stylesheet" href="../css/global/typography.css">
+    <link rel="stylesheet" href="../css/global/animations.css">
+    <link rel="stylesheet" href="../css/components/layout.css">
+    <link rel="stylesheet" href="../css/components/cards.css">
+    <link rel="stylesheet" href="../css/pages/gallery.css">
+</head>
+
+<body>
+    <div class="site-shell">
+        <header class="site-header">
+            <div class="container nav-wrap">
+                <a class="brand" data-brand href="../index.html">ASEC 815</a>
+                <button class="menu-toggle" data-menu-toggle aria-expanded="false"
+                    aria-label="Toggle navigation">MENU</button>
+                <nav class="nav-links" data-nav aria-label="Main navigation">
+                    <a href="../index.html">Home</a>
+                    <a href="../pages/gallery.html">Gallery</a>
+                    <a href="../pages/speedpaints.html">Speedpaints</a>
+                    <a href="../pages/commissions.html">Commissions</a>
+                    <a href="../pages/biography.html">Biography</a>
+                </nav>
+            </div>
+        </header>
+        <main class="site-main">
+            <section class="container gallery-intro">
+                <p class="eyebrow">A collection of visual explorations</p>
+                <h1>Gallery</h1>
+                <p>Illustration, process, covers and character design.</p>
+            </section>
+
+            <section class="container">
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="All">All works</button>
+                    <button class="filter-btn" data-filter="Personal">Personal</button>
+                    <button class="filter-btn" data-filter="School">School</button>
+                    <button class="filter-btn" data-filter="Fanarts">Fanarts</button>
+                    <button class="filter-btn" data-filter="Renders">Renders</button>
+                </div>
+
+                <p class="category-description" data-category-description></p>
+
+                <div class="project-grid" data-project-grid></div>
+            </section>
+        </main>
+        <footer class="site-footer" data-footer></footer>
+    </div>
+    <script type="module" src="../js/pages/gallery.js"></script>
+</body>
+
+</html>

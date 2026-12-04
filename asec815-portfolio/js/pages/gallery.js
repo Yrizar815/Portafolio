@@ -4,7 +4,21 @@ import { projectCard } from "../components/projectCard.js";
 import { initProjectModal } from "../components/projectModal.js";
 import { qs, qsa } from "../utils/dom.js";
 
+const category_description = {
+  All: "A curated collection of original illustrations, renders, and fanarts.",
+  Personal: "Full-color narrative pieces focused on atmosphere, lighting, and storytelling.",
+  School: "Original character sheets, costume explorations, and silhouette studies.",
+  Fanarts: "Personal tributes and reinterpretations of characters from books, anime, and comics.",
+  Renders: "3D renders, lighting studies, and visual development pieces."
+};
+
+const descriptionEl = qs("[data-category-description]");
 const target = qs("[data-project-grid]");
+
+function updateCategoryDescription(category) {
+  if (!descriptionEl) return;
+  descriptionEl.textContent = category_description[category] || "";
+}
 
 try {
   const projects = await getProjects();
@@ -15,6 +29,7 @@ try {
       ? projects
       : projects.filter((p) => p.category === category);
     target.innerHTML = filtered.map(projectCard).join("");
+    updateCategoryDescription(category);
   };
 
   render();

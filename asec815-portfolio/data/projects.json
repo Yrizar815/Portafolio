@@ -7,12 +7,12 @@
       "type": "Environment Concept",
       "year": "2026",
       "description": "An atmospheric environment study exploring an overgrown sanctuary and forgotten architecture.",
-      "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/Ritual.png",
+      "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/FC_Asec.png",
       "featured": true
     },
     {
       "id": "p02",
-      "title": "Ashen Wanderer",
+      "title": "Circus Show: The Juggler",
       "category": "Personal",
       "type": "Character Design",
       "year": "2026",
@@ -33,10 +33,10 @@
     {
       "id": "p04",
       "title": "Crimson Relic",
-      "category": "Various",
+      "category": "Personal",
       "type": "Prop Design",
       "year": "2025",
-      "description": "A collection of visual experiments for a mysterious ancient artifact.",
+      "description": "A visual experiment for a mysterious, vampire-like character.",
       "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/Vampiresa.png",
       "featured": false
     },
@@ -47,17 +47,85 @@
       "type": "Character Design",
       "year": "2025",
       "description": "A character concept exploring shape language and narrative accessories.",
-      "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/FC_Asec.png",
+      "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/Ritual.png",
       "featured": true
     },
     {
       "id": "p06",
-      "title": "Last Light Station",
-      "category": "Various",
+      "title": "Circus Show: The little trapeze artist",
+      "category": "Personal",
       "type": "Environment Concept",
       "year": "2024",
-      "description": "An environment composition balancing warm light and cool atmospheric shadows.",
+      "description": "An environment composition balancing cold light and cool atmospheric shadows.",
       "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/MolliePuppet.png",
+      "featured": false
+    },
+    {
+      "id": "p07",
+      "title": "The Golden Core",
+      "category": "Fanarts",
+      "year": "2026",
+      "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/JC_GC_FA.png",
+      "description": "A metaphorical representation of the secret shared between the Jiang siblings and the burden it takes.",
+      "featured": true
+    },
+    {
+      "id": "p08",
+      "title": "Jiang Wanyin Fanart",
+      "category": "Fanarts",
+      "year": "2026",
+      "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/AC1_E1v3.png",
+      "description": "An illustration made for the fanfic Again on AO3 by Nat_z6,",
+      "featured": false
+    },
+    {
+      "id": "p09",
+      "title": "Gwen Stacy",
+      "category": "Renders",
+      "type": "Lightning",
+      "year": "2026",
+      "description": "Exploring lightning and movement outside a train.",
+      "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/Portafolio_Asec.png",
+      "featured": false
+    },
+    {
+      "id": "p10",
+      "title": "Gwen Stacy",
+      "category": "Renders",
+      "type": "Lightning",
+      "year": "2026",
+      "description": "Exploring lightning and posing inside a train.",
+      "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/Portafolio_Asec%20(1).png",
+      "featured": false
+    },
+    {
+      "id": "p11",
+      "title": "Gwen Stacy",
+      "category": "Renders",
+      "type": "Lightning",
+      "year": "2026",
+      "description": "Exploring direct lightning and posing inside a train.",
+      "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/Portafolio_Asec%20(2).png",
+      "featured": false
+    },
+      {
+      "id": "p12",
+      "title": "Gwen Stacy",
+      "category": "Renders",
+      "type": "Lightning",
+      "year": "2026",
+      "description": "Exploring lightning and movement inside a train.",
+      "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/Portafolio_Asec%20(3).png",
+      "featured": false
+    },
+      {
+      "id": "p13",
+      "title": "Gwen Stacy",
+      "category": "Renders",
+      "type": "Lightning",
+      "year": "2026",
+      "description": "Exploring lightning and composition inside a train.",
+      "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/Portafolio_Asec%20(4).png",
       "featured": false
     }
   ]

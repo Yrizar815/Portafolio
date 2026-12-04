@@ -25,3 +25,13 @@
     color: var(--text);
     background: rgba(139, 92, 246, .12)
 }
+
+.category_description {
+    max-width: 65ch;
+    margin: 0 auto 28px;
+    text-align: center;
+    font-size: 0.92rem;
+    line-height: 1.6;
+    color: var(--muted, rgba(242, 237, 247, 0.72));
+    min-height: 1.6em;
+}
