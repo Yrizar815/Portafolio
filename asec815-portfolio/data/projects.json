@@ -8,7 +8,7 @@
       "year": "2026",
       "description": "An atmospheric environment study exploring an overgrown sanctuary and forgotten architecture.",
       "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/FC_Asec.png",
-      "featured": true
+      "featured": false
     },
     {
       "id": "p02",
@@ -31,10 +31,19 @@
       "featured": false
     },
     {
+      "id": "p18",
+      "title": "Siren",
+      "category": "Personal",
+      "year": "2026",
+      "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/FC_Sirejo2.png",
+      "description": "A scene at dusk by the sea, exploring reflections, depth, and values.",
+      "featured": false
+    },
+    {
       "id": "p04",
       "title": "Crimson Relic",
       "category": "Personal",
-      "type": "Prop Design",
+      "type": "Character Design",
       "year": "2025",
       "description": "A visual experiment for a mysterious, vampire-like character.",
       "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/Vampiresa.png",
@@ -48,7 +57,7 @@
       "year": "2025",
       "description": "A character concept exploring shape language and narrative accessories.",
       "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/Ritual.png",
-      "featured": true
+      "featured": false
     },
     {
       "id": "p06",
@@ -58,7 +67,7 @@
       "year": "2024",
       "description": "An environment composition balancing cold light and cool atmospheric shadows.",
       "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/MolliePuppet.png",
-      "featured": false
+      "featured": true
     },
     {
       "id": "p07",
@@ -75,7 +84,7 @@
       "category": "Fanarts",
       "year": "2026",
       "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/AC1_E1v3.png",
-      "description": "An illustration made for the fanfic Again on AO3 by Nat_z6,",
+      "description": "An illustration made for the fanfic Again on AO3 by Nat_z6, following linear forms and clear lights",
       "featured": false
     },
     {
@@ -108,7 +117,7 @@
       "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/Portafolio_Asec%20(2).png",
       "featured": false
     },
-      {
+    {
       "id": "p12",
       "title": "Gwen Stacy",
       "category": "Renders",
@@ -118,7 +127,7 @@
       "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/Portafolio_Asec%20(3).png",
       "featured": false
     },
-      {
+    {
       "id": "p13",
       "title": "Gwen Stacy",
       "category": "Renders",
@@ -127,6 +136,42 @@
       "description": "Exploring lightning and composition inside a train.",
       "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/Portafolio_Asec%20(4).png",
       "featured": false
-    }
+    },
+    {
+      "id": "p14",
+      "title": "Artic Monkeys",
+      "category": "Stickers",
+      "year": "2025",
+      "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/ArticMonkeys.png",
+      "description": "Based on the song Do I wanna know - Arctic Monkeys",
+      "featured": false
+    },
+    {
+      "id": "p15",
+      "title": "Las flores",
+      "category": "Stickers",
+      "year": "2025",
+      "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/LasFloresCT.png",
+      "description": "Based on the song Las Flores - Café Tacvba",
+      "featured": false
+    },
+    {
+      "id": "p16",
+      "title": "Musica Ligera",
+      "category": "Stickers",
+      "year": "2025",
+      "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/MusicaLigera.png",
+      "description": "Based on the song Musica Ligera - Soda Stereo",
+      "featured": false
+    },
+    {
+      "id": "p17",
+      "title": "Toluache",
+      "category": "Stickers",
+      "year": "2025",
+      "image": "https://ivkdmsivbwcikgwrhhyn.supabase.co/storage/v1/object/public/ImagenesP/Toluache.png",
+      "description": "Based on the song Toluache pa' mi negra - Panteón Rococó",
+      "featured": false
+    }    
   ]
 }

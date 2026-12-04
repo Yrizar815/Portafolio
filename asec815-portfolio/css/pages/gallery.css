@@ -35,3 +35,8 @@
     color: var(--muted, rgba(242, 237, 247, 0.72));
     min-height: 1.6em;
 }
+
+.project-card[data-category="Stickers"] img {
+    object-fit: contain;
+    padding: 16px;
+}

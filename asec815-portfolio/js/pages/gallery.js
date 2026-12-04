@@ -9,7 +9,8 @@ const category_description = {
   Personal: "Full-color narrative pieces focused on atmosphere, lighting, and storytelling.",
   School: "Original character sheets, costume explorations, and silhouette studies.",
   Fanarts: "Personal tributes and reinterpretations of characters from books, anime, and comics.",
-  Renders: "3D renders, lighting studies, and visual development pieces."
+  Renders: "3D renders, lighting studies, and visual development pieces.",
+  Stickers: "Custom die-cut sticker designs, chibi characters, and collectible decals."
 };
 
 const descriptionEl = qs("[data-category-description]");
